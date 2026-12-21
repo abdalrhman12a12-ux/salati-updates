@@ -1,7 +1,7 @@
 {
-  "version": "1.7.3",
-  "apk_url": "https://github.com/abdalrhman12a12-ux/salati-updates/releases/download/v1.7.3/salati-1.7.3.apk",
+  "version": "1.7.4",
+  "apk_url": "https://github.com/abdalrhman12a12-ux/salati-updates/releases/download/v1.7.4/salati-1.7.4.apk",
   "force_update": true,
-  "title": "تحديث جديد إلزامي (1.7.3)",
-  "notes": "الجديد في هذا الإصدار:\n• نقل التحديثات إلى مستودع جديد لضمان استمرارها.\n\nمع تحيات م. عبدالرحمن حسين"
+  "title": "تحديث جديد إلزامي (1.7.4)",
+  "notes": "الجديد في هذا الإصدار:\n• إصلاح تكرار الأذان وتأخره على بعض الأجهزة.\n• منع تشغيل صلاة على النبي أو التذكيرات بعد وقت الأذان مباشرة.\n\nمع تحيات م. عبدالرحمن حسين"
 }
